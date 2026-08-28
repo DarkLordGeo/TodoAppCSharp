@@ -1,0 +1,27 @@
+@todo_root = http://localhost:5173
+
+GET {{todo_root}}/api/Todo
+Accept: application/json
+###
+GET {{todo_root}}/api/Todo/2
+Accept: application/json
+
+###
+POST {{todo_root}}/api/Todo/
+Content-type: application/json
+{
+  "title":"this goes to database",
+  "isCompleted": false
+}
+###
+PUT {{todo_root}}/api/Todo/0
+Content-type: application/json
+{
+  "id": 4,
+  "title": "new_todo",
+  "isCompleted": true
+}
+
+###
+DELETE {{todo_root}}/api/Todo/0
+Accept: application/json
